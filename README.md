@@ -1,4 +1,4 @@
-### Hi, I'm [Adam](https://blog.adamstirtan.net) 👋 💻
+### Hi, I'm Adam 👋 💻
 
 [![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCK6NBCR7kEig-PGPuFoQNVQ?label=YouTube%20Views&style=for-the-badge)]([https://youtube.com/marcominerva](https://www.youtube.com/channel/UCK6NBCR7kEig-PGPuFoQNVQ))
 [![Static Badge](https://img.shields.io/badge/articles_read-100k+-green?style=for-the-badge)](https://www.c-sharpcorner.com/members/adam-stirtan3)
